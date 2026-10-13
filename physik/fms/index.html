@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,42 +8,40 @@
   <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
   <header class="site-header">
-    <nav class="nav">
+    <nav class="nav" aria-label="Hauptnavigation">
       <a class="logo" href="../../">
-        <span class="logo-mark">AS</span>
+        <span class="logo-mark" aria-hidden="true">AS</span>
         <span>Alec Strassen</span>
       </a>
       <div class="nav-links">
-        <a class="" href="../../">Start</a>
-        <a class="active" href="../../physik/">Physik</a>
-        <a class="" href="../../chemie/">Chemie</a>
+        <a href="../../">Start</a>
+        <a class="active" aria-current="true" href="../../physik/">Physik</a>
+        <a href="../../chemie/">Chemie</a>
       </div>
     </nav>
 
     <section class="hero hero-fms">
-      <div class="breadcrumb"><a href="../../">Start</a> / <a href="../../physik/">Physik</a> / <span>FMS</span></div>
-      <span class="eyebrow">Physik · FMS</span>
+      <nav class="breadcrumb" aria-label="Seitenpfad"><a href="../../">Start</a> / <a href="../../physik/">Physik</a> / <span aria-current="page">FMS</span></nav>
+      <span class="eyebrow">Physik</span>
       <h1>FMS</h1>
       <p>Unterrichtsmaterialien, Simulationen und Arbeitsblätter für die FMS.</p>
     </section>
   </header>
 
-  <main>
-    <h2 class="section-title">Bereiche</h2>
+  <main id="inhalt" tabindex="-1">
+    <h2 class="section-title">Themen und Werkzeuge</h2>
     <div class="grid">
       <a class="card card-kinematics" href="../../physik/fms/kinematik/">
-        <span class="tag">Thema</span>
         <h2>Kinematik</h2>
         <p>Ort, Weg, Geschwindigkeit und Bewegungsdiagramme.</p>
       </a>
       <a class="card card-electricity" href="../../physik/fms/elektrizitaet/">
-        <span class="tag">Thema</span>
         <h2>Elektrizität</h2>
         <p>Stromkreis, Spannung, Stromstärke und Widerstand.</p>
       </a>
       <a class="card card-simulation" href="../../physik/fms/simulationen/">
-        <span class="tag">Sammlung</span>
         <h2>Simulationen</h2>
         <p>Interaktive Simulationen für den Physikunterricht.</p>
       </a>
@@ -51,7 +49,8 @@
   </main>
 
   <footer class="footer">
-    © Alec Strassen · Unterrichtsmaterialien, Simulationen und Downloads
+    <span>© Alec Strassen</span>
+    <span>Unterrichtsmaterialien · Physik und Chemie</span>
   </footer>
 </body>
 </html>

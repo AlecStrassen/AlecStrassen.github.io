@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,37 +8,36 @@
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
   <header class="site-header">
-    <nav class="nav">
+    <nav class="nav" aria-label="Hauptnavigation">
       <a class="logo" href="../">
-        <span class="logo-mark">AS</span>
+        <span class="logo-mark" aria-hidden="true">AS</span>
         <span>Alec Strassen</span>
       </a>
       <div class="nav-links">
-        <a class="" href="../">Start</a>
-        <a class="active" href="../physik/">Physik</a>
-        <a class="" href="../chemie/">Chemie</a>
+        <a href="../">Start</a>
+        <a class="active" aria-current="page" href="../physik/">Physik</a>
+        <a href="../chemie/">Chemie</a>
       </div>
     </nav>
 
     <section class="hero hero-physics">
-      <div class="breadcrumb"><a href="../">Start</a> / <span>Physik</span></div>
-      <span class="eyebrow">Physik</span>
+      <nav class="breadcrumb" aria-label="Seitenpfad"><a href="../">Start</a> / <span aria-current="page">Physik</span></nav>
+      <span class="eyebrow">Unterricht</span>
       <h1>Physik</h1>
       <p>Unterrichtsmaterialien, Simulationen und Arbeitsblätter für den Physikunterricht.</p>
     </section>
   </header>
 
-  <main>
-    <h2 class="section-title">Bereiche</h2>
+  <main id="inhalt" tabindex="-1">
+    <h2 class="section-title">Schulstufen</h2>
     <div class="grid">
       <a class="card card-gymnasium" href="../physik/gymi/">
-        <span class="tag">Schulstufe</span>
         <h2>Gymnasium</h2>
         <p>Unterrichtsmaterialien für das Gymnasium.</p>
       </a>
       <a class="card card-fms" href="../physik/fms/">
-        <span class="tag">Schulstufe</span>
         <h2>FMS</h2>
         <p>Unterrichtsmaterialien für die FMS.</p>
       </a>
@@ -46,7 +45,8 @@
   </main>
 
   <footer class="footer">
-    © Alec Strassen · Unterrichtsmaterialien, Simulationen und Downloads
+    <span>© Alec Strassen</span>
+    <span>Unterrichtsmaterialien · Physik und Chemie</span>
   </footer>
 </body>
 </html>

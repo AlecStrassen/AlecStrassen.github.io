@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,29 +8,30 @@
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
   <header class="site-header">
-    <nav class="nav">
+    <nav class="nav" aria-label="Hauptnavigation">
       <a class="logo" href="../">
-        <span class="logo-mark">AS</span>
+        <span class="logo-mark" aria-hidden="true">AS</span>
         <span>Alec Strassen</span>
       </a>
       <div class="nav-links">
-        <a class="" href="../">Start</a>
-        <a class="" href="../physik/">Physik</a>
-        <a class="active" href="../chemie/">Chemie</a>
+        <a href="../">Start</a>
+        <a href="../physik/">Physik</a>
+        <a class="active" aria-current="page" href="../chemie/">Chemie</a>
       </div>
     </nav>
 
     <section class="hero hero-chemistry">
-      <div class="breadcrumb"><a href="../">Start</a> / <span>Chemie</span></div>
-      <span class="eyebrow">Chemie</span>
+      <nav class="breadcrumb" aria-label="Seitenpfad"><a href="../">Start</a> / <span aria-current="page">Chemie</span></nav>
+      <span class="eyebrow">Unterricht</span>
       <h1>Chemie</h1>
       <p>Hier entstehen später Chemie-Materialien, Experimente und Arbeitsblätter.</p>
     </section>
   </header>
 
-  <main>
-    <h2 class="section-title">Inhalte</h2>
+  <main id="inhalt" tabindex="-1">
+    <h2 class="section-title">Materialien</h2>
     <div class="list">
       <div class="placeholder">
         <strong>Hier entstehen neue Chemie-Inhalte.</strong>
@@ -40,7 +41,8 @@
   </main>
 
   <footer class="footer">
-    © Alec Strassen · Unterrichtsmaterialien, Simulationen und Downloads
+    <span>© Alec Strassen</span>
+    <span>Unterrichtsmaterialien · Physik und Chemie</span>
   </footer>
 </body>
 </html>

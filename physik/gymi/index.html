@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,37 +8,36 @@
   <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
   <header class="site-header">
-    <nav class="nav">
+    <nav class="nav" aria-label="Hauptnavigation">
       <a class="logo" href="../../">
-        <span class="logo-mark">AS</span>
+        <span class="logo-mark" aria-hidden="true">AS</span>
         <span>Alec Strassen</span>
       </a>
       <div class="nav-links">
-        <a class="" href="../../">Start</a>
-        <a class="active" href="../../physik/">Physik</a>
-        <a class="" href="../../chemie/">Chemie</a>
+        <a href="../../">Start</a>
+        <a class="active" aria-current="true" href="../../physik/">Physik</a>
+        <a href="../../chemie/">Chemie</a>
       </div>
     </nav>
 
     <section class="hero hero-gymnasium">
-      <div class="breadcrumb"><a href="../../">Start</a> / <a href="../../physik/">Physik</a> / <span>Gymnasium</span></div>
-      <span class="eyebrow">Physik · Gymnasium</span>
+      <nav class="breadcrumb" aria-label="Seitenpfad"><a href="../../">Start</a> / <a href="../../physik/">Physik</a> / <span aria-current="page">Gymnasium</span></nav>
+      <span class="eyebrow">Physik</span>
       <h1>Gymnasium</h1>
       <p>Unterrichtsmaterialien, Simulationen und Arbeitsblätter für das Gymnasium.</p>
     </section>
   </header>
 
-  <main>
-    <h2 class="section-title">Bereiche</h2>
+  <main id="inhalt" tabindex="-1">
+    <h2 class="section-title">Themen und Werkzeuge</h2>
     <div class="grid">
       <a class="card card-kinematics" href="../../physik/gymi/kinematik/">
-        <span class="tag">Thema</span>
         <h2>Kinematik</h2>
         <p>Ort, Weg, Geschwindigkeit und Bewegungsdiagramme.</p>
       </a>
       <a class="card card-simulation" href="../../physik/gymi/simulationen/">
-        <span class="tag">Sammlung</span>
         <h2>Simulationen</h2>
         <p>Interaktive Simulationen für den Physikunterricht.</p>
       </a>
@@ -46,7 +45,8 @@
   </main>
 
   <footer class="footer">
-    © Alec Strassen · Unterrichtsmaterialien, Simulationen und Downloads
+    <span>© Alec Strassen</span>
+    <span>Unterrichtsmaterialien · Physik und Chemie</span>
   </footer>
 </body>
 </html>
