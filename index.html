@@ -19,6 +19,7 @@
         <a class="active" aria-current="page" href="./">Start</a>
         <a href="physik/">Physik</a>
         <a href="chemie/">Chemie</a>
+        <a href="suche/">Suche</a>
       </div>
     </nav>
 
@@ -30,6 +31,24 @@
   </header>
 
   <main id="inhalt" tabindex="-1">
+    <section class="search-tools home-search" aria-labelledby="search-title">
+      <h2 id="search-title">Materialien finden</h2>
+      <form class="search-form" action="suche/" method="get" role="search">
+        <div class="search-field">
+          <label for="home-query">Suchbegriff</label>
+          <input id="home-query" name="q" type="search" placeholder="Zum Beispiel Kinematik oder Feder" maxlength="200" enterkeyhint="search">
+        </div>
+        <div class="search-stage">
+          <label for="home-stage">Schulstufe</label>
+          <select id="home-stage" name="stufe">
+            <option value="alle">Alle Schulstufen</option>
+            <option value="gymnasium">Gymnasium</option>
+            <option value="fms">FMS</option>
+          </select>
+        </div>
+        <button class="search-submit" type="submit">Suchen</button>
+      </form>
+    </section>
     <h2 class="section-title">Fächer</h2>
     <div class="grid">
       <a class="card card-physics" href="physik/">

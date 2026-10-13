@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suche · Alec Strassen</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../search.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a class="logo" href="../">
+        <span class="logo-mark" aria-hidden="true">AS</span>
+        <span>Alec Strassen</span>
+      </a>
+      <div class="nav-links">
+        <a href="../">Start</a>
+        <a href="../physik/">Physik</a>
+        <a href="../chemie/">Chemie</a>
+        <a class="active" aria-current="page" href="./">Suche</a>
+      </div>
+    </nav>
+    <section class="hero">
+      <nav class="breadcrumb" aria-label="Seitenpfad"><a href="../">Start</a> / <span aria-current="page">Suche</span></nav>
+      <span class="eyebrow">Unterrichtsmaterialien</span>
+      <h1>Suche</h1>
+      <p>Themen, Simulationen und PDFs finden.</p>
+    </section>
+  </header>
+  <main id="inhalt" tabindex="-1">
+    <section class="search-tools" aria-label="Suche und Schulstufenfilter">
+      <form id="material-search" class="search-form" action="./" method="get" role="search">
+        <div class="search-field">
+          <label for="search-query">Suchbegriff</label>
+          <input id="search-query" name="q" type="search" placeholder="Zum Beispiel Kinematik oder Feder" maxlength="200" enterkeyhint="search" aria-controls="search-results">
+        </div>
+        <div class="search-stage">
+          <label for="search-stage">Schulstufe</label>
+          <select id="search-stage" name="stufe" aria-controls="search-results">
+            <option value="alle">Alle Schulstufen</option>
+            <option value="gymnasium">Gymnasium</option>
+            <option value="fms">FMS</option>
+          </select>
+        </div>
+        <button class="search-submit" type="submit">Suchen</button>
+      </form>
+    </section>
+    <h2 class="section-title" id="results-title">Ergebnisse</h2>
+    <section class="search-output" aria-labelledby="results-title">
+      <p class="search-count" id="search-count" role="status" aria-live="polite" aria-atomic="true"></p>
+      <ul class="search-results" id="search-results"></ul>
+      <div class="search-empty" id="search-empty" hidden>
+        <p>Keine passenden Inhalte gefunden. Versuche einen kürzeren Suchbegriff oder wähle «Alle Schulstufen».</p>
+        <button class="search-reset" id="search-reset" type="button">Suche zurücksetzen</button>
+      </div>
+    </section>
+    <noscript class="search-noscript"><p>Für die Suche bitte JavaScript aktivieren. Die Materialien sind auch über die Bereiche <a href="../physik/gymi/">Gymnasium</a> und <a href="../physik/fms/">FMS</a> erreichbar.</p></noscript>
+  </main>
+  <footer class="footer">
+    <span>© Alec Strassen</span>
+    <span>Unterrichtsmaterialien · Physik und Chemie</span>
+  </footer>
+</body>
+</html>
