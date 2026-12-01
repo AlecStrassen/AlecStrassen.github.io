@@ -1421,7 +1421,7 @@
   function resize(){if(resizeFrame)return;resizeFrame=requestAnimationFrame(()=>{resizeFrame=0;renderPlot();});}
   if(window.ResizeObserver)new ResizeObserver(resize).observe($("graphStage"));else window.addEventListener("resize",resize);
   const params=new URLSearchParams(location.search),from=params.get("from")||(document.referrer.includes("/gymi/")?"gymnasium":document.referrer.includes("/fms/")?"fms":null);
-  if(document.body.dataset.standalone==="true"){$("backLink").href="https://alecstrassen.github.io/astrassen/physik/fms/simulationen/";$("backLink").textContent="Zur Website ↗";}
+  if(document.body.dataset.standalone==="true"){$("backLink").href="https://alecstrassen.github.io/physik/fms/simulationen/";$("backLink").textContent="Zur Website ↗";}
   else if(from==="gymnasium"||from==="fms"){$("backLink").href=from==="gymnasium"?"../gymi/simulationen/":"../fms/simulationen/";$("backLink").textContent=from==="gymnasium"?"← Gymnasium-Simulationen":"← FMS-Simulationen";}
   const requested=params.get("kontext");if(requested&&requested!=="math"&&contexts[requested])enterFree(requested);else enterStep(0,false);
 }());</script>

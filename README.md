@@ -28,9 +28,9 @@ Suchbegriff und Filter stehen in der URL (`suche/?q=feder&stufe=fms`); solche Li
    git push
    ```
 3. Danach öffnen:
-   `https://alecstrassen.github.io/astrassen/`
+   `https://alecstrassen.github.io/`
 
 ## Wichtig
 
-Da deine Seite unter `/astrassen/` läuft, wurden relative Links verwendet.
+Die Seite verwendet relative Links.
 Keine Links mit `/` am Anfang verwenden.
