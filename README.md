@@ -1,4 +1,4 @@
-# Alec Strassen Website Starter
+# Alec Strassen Website
 
 ## Struktur
 
@@ -20,15 +20,18 @@ Suchbegriff und Filter stehen in der URL (`suche/?q=feder&stufe=fms`); solche Li
 
 ## Hochladen
 
-1. Dateien in deinen lokalen Ordner `Website` kopieren.
-2. In PowerShell im Ordner `Website`:
-   ```powershell
-   git add .
-   git commit -m "website struktur erstellt"
-   git push
-   ```
-3. Danach öffnen:
-   `https://alecstrassen.github.io/`
+Im Terminal im Ordner `Webseite`:
+```sh
+git add .
+git commit -m "Beschreibung der Änderung"
+git push
+```
+Nach ein bis zwei Minuten ist die Änderung auf `https://alecstrassen.github.io/` sichtbar.
+
+## Simulationen
+
+Die Simulationen liegen im separaten Repo `Simulationen` und werden über
+`https://alecstrassen.github.io/Simulationen/<Datei>.html?from=gymnasium` bzw. `?from=fms` verlinkt.
 
 ## Wichtig
 
