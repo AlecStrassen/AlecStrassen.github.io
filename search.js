@@ -13,19 +13,19 @@
       title: 'Kinematik-Labor', type: 'Simulation',
       description: 'Bewegungen untersuchen und Orts-, Geschwindigkeits- und Beschleunigungsdiagramme vergleichen.',
       keywords: 'Mechanik Kinematik Ort Weg Zeit Geschwindigkeit Beschleunigung gleichförmige gleichmässig beschleunigte Bewegung Quiz',
-      links: { gymnasium: 'physik/gymi/simulationen/kinematik-labor.html', fms: 'physik/fms/simulationen/kinematik-labor.html' }
+      links: { gymnasium: 'https://alecstrassen.github.io/Simulationen/Kinematik_Labor.html?from=gymnasium', fms: 'https://alecstrassen.github.io/Simulationen/Kinematik_Labor.html?from=fms' }
     },
     {
       title: 'Von Beobachtungen zu einem Modell', type: 'Simulation',
       description: 'Mit einer Feder experimentieren und aus Beobachtungen ein physikalisches Modell entwickeln.',
       keywords: 'Feder Federkraft Hooke Hookesches Gesetz Experiment Messung Dehnung',
-      links: { gymnasium: 'physik/simulationen/von-beobachtungen-zu-einem-modell.html?from=gymnasium', fms: 'physik/simulationen/von-beobachtungen-zu-einem-modell.html?from=fms' }
+      links: { gymnasium: 'https://alecstrassen.github.io/Simulationen/Feder.html?from=gymnasium', fms: 'https://alecstrassen.github.io/Simulationen/Feder.html?from=fms' }
     },
     {
       title: 'Labor für lineare Funktionen', type: 'Simulation',
       description: 'Geraden, Steigung und Achsenabschnitt in Mathematik und Physik untersuchen.',
       keywords: 'Gerade Geraden Steigungsdreieck Diagramm lineare Funktion Funktionen Mathematik Quiz',
-      links: { gymnasium: 'physik/simulationen/lineare_funktionen.html?from=gymnasium', fms: 'physik/simulationen/lineare_funktionen.html?from=fms' }
+      links: { gymnasium: 'https://alecstrassen.github.io/Simulationen/Lineare_Funktionen.html?from=gymnasium', fms: 'https://alecstrassen.github.io/Simulationen/Lineare_Funktionen.html?from=fms' }
     },
     {
       title: 'Organisation', type: 'PDF',
