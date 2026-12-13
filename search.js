@@ -28,6 +28,24 @@
       links: { gymnasium: 'https://alecstrassen.github.io/Simulationen/Lineare_Funktionen.html?from=gymnasium', fms: 'https://alecstrassen.github.io/Simulationen/Lineare_Funktionen.html?from=fms' }
     },
     {
+      title: 'Reibungselektrizität', type: 'Simulation',
+      description: 'Gegenstände am Tuch reiben und beobachten, welche Ladungen wandern und welche bleiben.',
+      keywords: 'Elektrizität statische Elektrizität Elektrostatik Ladung Ladungen Elektronen Glasstab Seide Erdung',
+      links: { fms: 'https://alecstrassen.github.io/Simulationen/Statische_Elektrizitaet.html?from=fms' }
+    },
+    {
+      title: 'Stromkreis-Labor', type: 'Simulation',
+      description: 'Spannung und Widerstände verändern, Messgeräte ablesen und eigene Schaltungen bauen.',
+      keywords: 'Elektrizität Strom Stromstärke Spannung Widerstand Ohmsches Gesetz Kirchhoff Maschenregel Knotenregel Serieschaltung Parallelschaltung Baukasten',
+      links: { fms: 'https://alecstrassen.github.io/Simulationen/Stromkreis_Labor.html?from=fms' }
+    },
+    {
+      title: 'Widerstand eines Drahtes', type: 'Simulation',
+      description: 'Untersuchen, wie der Widerstand eines Drahtes von Material, Länge und Durchmesser abhängt.',
+      keywords: 'Elektrizität spezifischer Widerstand Querschnitt Leiter Praktikum Rätsel',
+      links: { fms: 'https://alecstrassen.github.io/Simulationen/Spezifischer_Widerstand.html?from=fms' }
+    },
+    {
       title: 'Organisation', type: 'PDF',
       description: 'PDF-Skript aus dem Bereich Kinematik am Gymnasium.',
       keywords: 'Organisationsunterlagen Unterricht Physik',
