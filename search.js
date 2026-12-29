@@ -16,6 +16,12 @@
       links: { gymnasium: 'https://alecstrassen.github.io/Simulationen/Kinematik_Labor.html?from=gymnasium', fms: 'https://alecstrassen.github.io/Simulationen/Kinematik_Labor.html?from=fms' }
     },
     {
+      title: 'Newton-Labor', type: 'Simulation',
+      description: 'Untersuchen, wie Kräfte Bewegungen verändern: Trägheit, Kraft und Masse, Wechselwirkung.',
+      keywords: 'Mechanik Dynamik Newton Newtonsche Gesetze Kraft Kräfte Masse Beschleunigung Trägheit Wechselwirkung Quiz',
+      links: { fms: 'https://alecstrassen.github.io/Simulationen/Newton_Labor.html?from=fms' }
+    },
+    {
       title: 'Arbeit-Labor', type: 'Simulation',
       description: 'Beim Ziehen, Heben und Spannen einer Feder untersuchen, wie viel Arbeit verrichtet wird.',
       keywords: 'Mechanik Arbeit Kraft Weg Joule Hubarbeit Rampe Reibungsarbeit Spannarbeit Feder Quiz',
