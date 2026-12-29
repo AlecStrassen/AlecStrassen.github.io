@@ -16,6 +16,18 @@
       links: { gymnasium: 'https://alecstrassen.github.io/Simulationen/Kinematik_Labor.html?from=gymnasium', fms: 'https://alecstrassen.github.io/Simulationen/Kinematik_Labor.html?from=fms' }
     },
     {
+      title: 'Arbeit-Labor', type: 'Simulation',
+      description: 'Beim Ziehen, Heben und Spannen einer Feder untersuchen, wie viel Arbeit verrichtet wird.',
+      keywords: 'Mechanik Arbeit Kraft Weg Joule Hubarbeit Rampe Reibungsarbeit Spannarbeit Feder Quiz',
+      links: { fms: 'https://alecstrassen.github.io/Simulationen/Arbeit_Labor.html?from=fms' }
+    },
+    {
+      title: 'Energie-Labor', type: 'Simulation',
+      description: 'An Halfpipe, Achterbahn und Trampolin beobachten, wie sich Energie umwandelt.',
+      keywords: 'Mechanik Energie potenzielle kinetische Energie Spannenergie Energieerhaltung Energieumwandlung Joule Quiz',
+      links: { fms: 'https://alecstrassen.github.io/Simulationen/Energie_Labor.html?from=fms' }
+    },
+    {
       title: 'Von Beobachtungen zu einem Modell', type: 'Simulation',
       description: 'Mit einer Feder experimentieren und aus Beobachtungen ein physikalisches Modell entwickeln.',
       keywords: 'Feder Federkraft Hooke Hookesches Gesetz Experiment Messung Dehnung',
