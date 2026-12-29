@@ -16,6 +16,12 @@
       links: { gymnasium: 'https://alecstrassen.github.io/Simulationen/Kinematik_Labor.html?from=gymnasium', fms: 'https://alecstrassen.github.io/Simulationen/Kinematik_Labor.html?from=fms' }
     },
     {
+      title: 'Kräfte-Labor', type: 'Simulation',
+      description: 'Kräfte addieren, Seil und Rolle, schiefe Ebene und Reibung untersuchen und Freikörperbilder zeichnen.',
+      keywords: 'Mechanik Dynamik Kraft resultierende Vektoren Vektoraddition Seilkraft Flaschenzug Atwood Fallmaschine Normalkraft Haftreibung Gleitreibung Winkel Quiz',
+      links: { gymnasium: 'https://alecstrassen.github.io/Simulationen/Kr%C3%A4fte_Labor.html?from=gymnasium' }
+    },
+    {
       title: 'Newton-Labor', type: 'Simulation',
       description: 'Untersuchen, wie Kräfte Bewegungen verändern: Trägheit, Kraft und Masse, Wechselwirkung.',
       keywords: 'Mechanik Dynamik Newton Newtonsche Gesetze Kraft Kräfte Masse Beschleunigung Trägheit Wechselwirkung Quiz',
